@@ -3,6 +3,8 @@ title: "ChatGPT before Google: managers' new reflex for evaluating an AI platfor
 description: "50% of managers now start their tool search in ChatGPT, not Google. Here's what that changes for evaluating an AI agent platform."
 pubDate: 2026-04-29
 author: stephane-dine
+image: "../../assets/blog/agents-ia-acheteurs-chatgpt-pas-google-2026-04-29.png"
+imageAlt: "A laptop showing a conversation with an AI, next to a magnifying glass."
 ---
 
 You probably still use Google to search for an AI agent platform. That's normal. But the first impression is now formed somewhere else — before the Google search even begins.

@@ -4,6 +4,8 @@ seoTitle: "Interim Manager Cost: 7.5 Months, Over €1,300 a Day"
 description: "Interim manager cost in France: 7.5 months on average, daily rate above €1,300. What the France Transition figures cover and what to settle before signing."
 pubDate: 2026-10-01
 author: stephane-dine
+image: "../../assets/blog/manager-de-transition-7-5-mois-en-moyenne-plus-de-1-300-par-jour.png"
+imageAlt: "A desk calendar with circled days, next to a stack of euro coins."
 ---
 
 An interim manager assignment in France lasts 7.5 months on average, at an average daily rate above €1,300 (Source: [France Transition, press release republished by Cercomm](https://www.cercomm.net/le-management-de-transition-confirme-son-role-strategique-dans-la-transformation-des-entreprises), 2026). These benchmarks come from the second-half 2025 barometer of France Transition. It is the French federation of interim management firms. Cercomm is a French recruitment news site.

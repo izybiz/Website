@@ -3,6 +3,8 @@ title: "ChatGPT avant Google : le nouveau réflexe des managers pour évaluer un
 description: "50 % des managers débutent maintenant leur recherche d'outils dans ChatGPT, pas sur Google. Voici ce que ça change pour évaluer une plateforme agents IA."
 pubDate: 2026-04-29
 author: stephane-dine
+image: "../../assets/blog/agents-ia-acheteurs-chatgpt-pas-google-2026-04-29.png"
+imageAlt: "Un ordinateur portable affichant une conversation avec une IA, à côté d'une loupe."
 ---
 
 Vous utilisez probablement encore Google pour chercher une plateforme agents IA. C'est normal. Mais la première impression se forme maintenant ailleurs — avant même que la recherche Google commence.

@@ -3,6 +3,8 @@ title: "GEO pour dirigeants : pourquoi 40 % des projets agents IA vont échouer 
 description: "40 % des projets GEO confiés à des agents IA vont échouer d'ici 2027 — pas à cause de l'IA, mais faute de validation humaine. Ce que ça change pour un dirigeant."
 pubDate: 2026-05-04
 author: stephane-dine
+image: "../../assets/blog/geo-dirigeants-agents-ia-supervision.png"
+imageAlt: "Un porte-bloc avec une liste de cases cochées et une case barrée, à côté d'un tampon de validation."
 ---
 
 Vous entendez parler de GEO depuis quelques mois. Peut-être avez-vous demandé à votre équipe marketing de regarder ça. Peut-être avez-vous testé un outil. Le résultat est probablement le même que pour les autres projets IA que vous avez lancés.
