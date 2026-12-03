@@ -1,6 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
+import { Image } from "astro:assets";
 import { t } from "../../../data/ui-strings";
 
 const posts = (await getCollection("blog-en"))
@@ -25,6 +26,15 @@ const posts = (await getCollection("blog-en"))
           return (
             <li class="blog-card">
               <a class="blog-card__link" href={`/en/blog/${slug}/`}>
+                {post.data.image && (
+                  <Image
+                    class="blog-card__image"
+                    src={post.data.image}
+                    alt=""
+                    widths={[400, 600, 800]}
+                    sizes="(max-width: 767px) 100vw, (max-width: 1024px) 50vw, 380px"
+                  />
+                )}
                 <time class="blog-card__date" datetime={post.data.pubDate.toISOString()}>{date}</time>
                 <div class="blog-card__content">
                   <h2 class="blog-card__title">{post.data.title}</h2>

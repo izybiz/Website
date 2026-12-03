@@ -4,6 +4,8 @@ seoTitle: "Manager de transition : 7,5 mois, plus de 1 300 € par jour"
 description: "Tarif manager de transition : taux journalier moyen au-dessus de 1 300 € et mission de 7,5 mois selon France Transition. Repères chiffrés et limites."
 pubDate: 2026-10-01
 author: stephane-dine
+image: "../../assets/blog/manager-de-transition-7-5-mois-en-moyenne-plus-de-1-300-par-jour.png"
+imageAlt: "Un calendrier de bureau aux jours entourés, à côté d'une pile de pièces en euros."
 ---
 
 Une mission de manager de transition dure 7,5 mois en moyenne, pour un taux journalier moyen au-dessus de 1 300 € (Source : [France Transition, communiqué repris par Cercomm](https://www.cercomm.net/le-management-de-transition-confirme-son-role-strategique-dans-la-transformation-des-entreprises), 2026). Ces repères viennent du baromètre du 2e semestre 2025, publié par la fédération du secteur.

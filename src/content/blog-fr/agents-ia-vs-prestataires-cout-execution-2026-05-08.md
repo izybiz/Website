@@ -3,6 +3,8 @@ title: "Agents IA vs prestataires : ce que ça change vraiment pour votre budget
 description: "Pour les missions d'exécution récurrentes, agents IA ou prestataires ? Coûts réels, délais et contrôle : la comparaison que personne ne fait encore."
 pubDate: 2026-05-08
 author: stephane-dine
+image: "../../assets/blog/agents-ia-vs-prestataires-cout-execution-2026-05-08.png"
+imageAlt: "Une balance avec des pièces en euros sur un plateau et une bulle de conversation d'IA sur l'autre."
 ---
 
 **600 €/jour pour un consultant IA freelance. Quelques euros pour la même mission confiée à des agents IA.**

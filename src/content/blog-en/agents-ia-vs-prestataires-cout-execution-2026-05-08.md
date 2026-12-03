@@ -3,6 +3,8 @@ title: "AI agents vs. service providers: what it really changes for your executi
 description: "For recurring execution tasks, AI agents or service providers? Real costs, timelines and control: the comparison no one's made yet."
 pubDate: 2026-05-08
 author: stephane-dine
+image: "../../assets/blog/agents-ia-vs-prestataires-cout-execution-2026-05-08.png"
+imageAlt: "A balance scale with euro coins on one pan and an AI chat bubble on the other."
 ---
 
 **€600/day for a freelance AI consultant. A few euros for the same mission handled by AI agents.**

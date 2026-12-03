@@ -4,6 +4,8 @@ seoTitle: "AI Visibility Score: Why SEO Alone Isn't Enough"
 description: "AI visibility score: businesses average 38/100, 91% stay below 60. Here's how to check whether AI tools actually cite yours, and where to start"
 pubDate: 2026-09-24
 author: stephane-dine
+image: "../../assets/blog/score-de-visibilite-ia-pourquoi-un-bon-score-seo-ne-suffit-plus.png"
+imageAlt: "A score gauge with its needle on a low value, between a magnifying glass and a chat bubble."
 ---
 
 The average AI visibility score sits at 38 out of 100. That's the finding from a 2026 Surfeo study of 518 companies, tested against ChatGPT, Gemini, Perplexity, and Claude. **91% of them stay below 60 points: AI models barely ever mention them** (Source: [Surfeo](https://surfeo.ai/en/blog/ai-visibility-report-2026), 2026). A solid Google ranking says nothing about that number.

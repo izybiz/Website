@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { getCollection, render } from "astro:content";
+import { Image, getImage } from "astro:assets";
 import { authors } from "../../data/authors";
 import { t } from "../../data/ui-strings";
 
@@ -28,6 +29,13 @@ const olderPath = olderPost ? `/blog/${olderPost.id.replace(/\.md$/, "")}/` : nu
 
 const author = post.data.author ? authors[post.data.author] : null;
 
+// Image de partage : l'illustration de l'article en JPEG 1200 × 675 (les réseaux
+// lisent mal le WebP), à défaut l'image par défaut du site.
+const ogIllustration = post.data.image
+  ? await getImage({ src: post.data.image, format: "jpg", width: 1200, height: 675 })
+  : null;
+const ogImage = ogIllustration ? new URL(ogIllustration.src, Astro.site).href : undefined;
+
 const currentPath = `/blog/${currentSlug}/`;
 ---
 
@@ -35,6 +43,9 @@ const currentPath = `/blog/${currentSlug}/`;
   title={post.data.seoTitle ?? post.data.title}
   description={post.data.description}
   ogType="article"
+  ogImage={ogImage}
+  ogImageWidth={ogIllustration ? 1200 : undefined}
+  ogImageHeight={ogIllustration ? 675 : undefined}
   pubDate={post.data.pubDate.toISOString()}
   author={author ? { name: author.name, url: author.url } : undefined}
   canonicalPath={currentPath}
@@ -58,6 +69,17 @@ const currentPath = `/blog/${currentSlug}/`;
       <h1 class="article-page__title">{post.data.title}</h1>
       <p class="article-page__description">{post.data.description}</p>
       <time class="article-page__date" datetime={post.data.pubDate.toISOString()}>{pubDate}</time>
+      {post.data.image && (
+        <Image
+          class="article-page__image"
+          src={post.data.image}
+          alt={post.data.imageAlt ?? ""}
+          widths={[600, 900, 1200]}
+          sizes="(max-width: 860px) 100vw, 820px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      )}
       <div class="article-page__body">
         <Content />
       </div>

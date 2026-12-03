@@ -4,6 +4,8 @@ seoTitle: "Score de visibilité IA : le score SEO ne suffit plus"
 description: "Score de visibilité IA : 38/100 en moyenne, 91% des PME sous la barre des 60. Comment savoir si les IA vous citent déjà, et par où commencer ?"
 pubDate: 2026-09-24
 author: stephane-dine
+image: "../../assets/blog/score-de-visibilite-ia-pourquoi-un-bon-score-seo-ne-suffit-plus.png"
+imageAlt: "Un compteur de score dont l'aiguille indique une valeur faible, entre une loupe et une bulle de conversation."
 ---
 
 Le score de visibilité IA moyen des entreprises testées plafonne à 38 sur 100, selon une étude publiée en 2026 par Surfeo sur 518 entreprises testées face à ChatGPT, Gemini, Perplexity et Claude. **91% de ces entreprises restent sous la barre des 60 sur 100 : les IA ne les citent presque jamais** (Source : [Surfeo](https://surfeo.ai/en/blog/ai-visibility-report-2026), 2026). Un classement Google correct ne dit rien de ce chiffre-là.

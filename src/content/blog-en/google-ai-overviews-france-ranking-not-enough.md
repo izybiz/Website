@@ -4,6 +4,8 @@ seoTitle: "Google AI Overviews in France: Ranking First Isn't Enough"
 description: "Google's AI Overviews are live in France: 61% of organic clicks lost for sites left uncited. What it changes for SME visibility, and how to measure yours."
 pubDate: 2026-09-15
 author: lucie-dine
+image: "../../assets/blog/apercus-ia-en-france-pourquoi-etre-1er-sur-google-ne-suffit-plus.png"
+imageAlt: "Two search results pages side by side: on the second, an AI answer block has moved above the top result."
 ---
 
 Google's AI Overviews went live in France on July 22, and they're changing how a business needs to think about visibility.

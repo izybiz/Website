@@ -4,6 +4,8 @@ seoTitle: "Aperçus IA en France : visibilité PME, ce qui change"
 description: "Les Aperçus IA sont arrivés en France : 61% de clic organique perdu hors citation. Ce que ça change pour la visibilité PME et comment mesurer la vôtre."
 pubDate: 2026-09-15
 author: lucie-dine
+image: "../../assets/blog/apercus-ia-en-france-pourquoi-etre-1er-sur-google-ne-suffit-plus.png"
+imageAlt: "Deux pages de résultats côte à côte : sur la seconde, un bloc de réponse d'IA est passé devant le premier résultat."
 ---
 
 Les Aperçus IA de Google sont arrivés en France le 22 juillet, et ils changent la manière dont une entreprise doit penser sa visibilité.
