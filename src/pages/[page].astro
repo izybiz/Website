@@ -1,0 +1,29 @@
+---
+// Gabarit des pages écrites par Izy (épopée IzyLLM #2676, P1).
+// Une page = un fichier de src/content/pages-fr/, servi à /<nom-du-fichier>/.
+// Une adresse déjà prise par une page du site l'emporte : Astro sert la page
+// statique et ignore celle-ci (Izy ne propose jamais une adresse existante).
+import Layout from "../layouts/Layout.astro";
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages-fr");
+  return pages.map((page) => ({ params: { page: page.id.replace(/\.md$/, "") }, props: { page } }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+const chemin = `/${page.id.replace(/\.md$/, "")}/`;
+---
+
+<Layout title={page.data.seoTitle} description={page.data.description} canonicalPath={chemin}>
+  <main>
+    <article class="article-page" data-section="izy-page">
+      <h1 class="article-page__title">{page.data.title}</h1>
+      <p class="article-page__description">{page.data.description}</p>
+      <div class="article-page__body">
+        <Content />
+      </div>
+    </article>
+  </main>
+</Layout>

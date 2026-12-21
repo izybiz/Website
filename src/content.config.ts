@@ -23,7 +23,28 @@ const blogSchema = ({ image }: SchemaContext) => z.object({
   imageAlt: z.string().optional(),
 });
 
+// Gabarit des pages écrites par Izy (épopée IzyLLM #2676, P1). Izy écrit un fichier
+// Markdown par page dans src/content/pages-fr/ ; ce gabarit le met en page à
+// l'adresse /<nom-du-fichier>/. Izy n'écrit jamais de code : ce que le site sait
+// recevoir est annoncé dans izy.json, à la racine du dépôt.
+const pageSchema = () => z.object({
+  // Grand titre (H1) de la page.
+  title: z.string(),
+  // Titre pour Google (<title>), 60 caractères au plus.
+  seoTitle: z.string().max(60),
+  // Description pour Google, 155 caractères au plus.
+  description: z.string().max(155),
+  // Recherches visées par la page, gardées pour mémoire ; jamais affichées.
+  recherches: z.array(z.object({ requete: z.string(), volume: z.number().optional(), pays: z.string().optional() })).default([]),
+  // Date de la validation dans Izy.
+  validee: z.date(),
+});
+
 export const collections = {
+  "pages-fr": defineCollection({
+    loader: glob({ base: "./src/content/pages-fr", pattern: "**/*.md" }),
+    schema: pageSchema,
+  }),
   "blog-fr": defineCollection({
     loader: glob({ base: "./src/content/blog-fr", pattern: "**/*.md" }),
     schema: blogSchema,

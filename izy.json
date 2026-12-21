@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "site": "https://izybiz.fr",
+  "recoit": {
+    "articles": { "fr": "src/content/blog-fr", "en": "src/content/blog-en" },
+    "pages": { "fr": "src/content/pages-fr" }
+  }
+}
